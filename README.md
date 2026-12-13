@@ -1,2 +1,0 @@
-# Streex
-Juego Streex
